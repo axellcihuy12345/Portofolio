@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modern Portfolio</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      overflow-x: hidden;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(40px);
+      transition: all 0.8s ease;
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="bg-zinc-950 text-white font-sans overflow-x-hidden w-full">
+
+  <!-- Navbar -->
+  <header class="fixed top-0 left-0 w-full z-50 backdrop-blur-lg bg-black/30 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 py-4 flex items-center justify-between">
+      <h1 class="text-2xl font-bold">Axell</h1>
+
+      <!-- Desktop Menu -->
+      <nav class="hidden md:flex gap-8 text-sm font-medium">
+        <a href="#home" class="hover:text-cyan-400 transition">Home</a>
+        <a href="#about" class="hover:text-cyan-400 transition">About</a>
+        <a href="#experience" class="hover:text-cyan-400 transition">Experience</a>
+        <a href="#skills" class="hover:text-cyan-400 transition">Skills</a>
+        <a href="#projects" class="hover:text-cyan-400 transition">Projects</a>
+        <a href="#footer" class="hover:text-cyan-400 transition">Contact</a>
+      </nav>
+
+      <!-- Hamburger -->
+      <button id="menu-btn" class="md:hidden">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-zinc-900 border-t border-white/10">
+      <nav class="flex flex-col text-center py-6 gap-5 text-base font-medium">
+        <a href="#home" class="mobile-link hover:text-cyan-400">Home</a>
+        <a href="#about" class="mobile-link hover:text-cyan-400">About</a>
+        <a href="#experience" class="mobile-link hover:text-cyan-400">Experience</a>
+        <a href="#skills" class="mobile-link hover:text-cyan-400">Skills</a>
+        <a href="#projects" class="mobile-link hover:text-cyan-400">Projects</a>
+        <a href="#footer" class="mobile-link hover:text-cyan-400">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="home" class="min-h-screen flex items-center justify-center px-4 sm:px-6 pt-28 pb-16 bg-gradient-to-b from-zinc-950 via-zinc-900 to-zinc-950">
+    <div class="text-center reveal w-full max-w-2xl mx-auto">
+      <div class="w-28 h-28 sm:w-36 sm:h-36 mx-auto rounded-full border-4 border-cyan-400 p-1 shadow-[0_0_40px_rgba(34,211,238,0.5)] overflow-hidden">
+        <img src="img/pp.jpg" alt="profile" class="w-full h-full object-cover rounded-full">
+      </div>
+      <br>
+      <p class="text-cyan-400 text-sm tracking-[0.2em] uppercase mb-4">
+  Hello I'm
+</p>
+      <h1 class="mt-8 text-2xl sm:text-3xl md:text-4xl font-bold leading-tight">Axeelll</h1>
+      <p class="mt-3 text-sm text-zinc-400 max-w-xl mx-auto text-sm md:text-base leading-relaxed px-2">
+        Junior Fullstack Web Developer focused on responsive and modern web development.
+      </p>
+
+      <div class="mt-6 flex flex-col sm:flex-row gap-3 justify-center w-full sm:w-auto px-4 sm:px-0">
+        <a href="#footer" class="w-full sm:w-auto px-5 py-2.5 rounded-xl bg-cyan-400 text-black font-semibold hover:scale-105 transition text-center">
+          Contact Me
+        </a>
+
+        <a href="#projects" class="w-full sm:w-auto px-5 py-2.5 rounded-xl border border-white/20 hover:bg-white/10 transition text-center">
+          View Projects
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-16 sm:py-20 px-4 sm:px-6">
+    <div class="max-w-5xl mx-auto reveal w-full">
+      <h2 class="text-2xl md:text-3xl font-bold mb-8 text-center">About Me</h2>
+
+      <div class="bg-zinc-900 border border-white/10 rounded-2xl p-5 sm:p-6 text-zinc-300 leading-relaxed text-center shadow-lg">
+  I am a Junior Web Developer focused on building responsive and modern websites. I have experience developing landing pages and web-based systems using Laravel, PHP, MySQL, Tailwind CSS, and Bootstrap.
+</div>
+    </div>
+  </section>
+
+  <!-- Experience -->
+  <section id="experience" class="py-16 sm:py-20 px-4 sm:px-6 bg-zinc-900/40">
+  <div class="max-w-4xl mx-auto reveal">
+
+    <h2 class="text-2xl md:text-3xl font-bold mb-10 text-center">
+      Experience
+    </h2>
+
+    <div class="bg-zinc-900 border border-white/10 rounded-2xl p-5 sm:p-6 shadow-lg text-center">
+
+      <h3 class="text-xl font-semibold">
+        Frontend Developer Intern – PT BungaBung
+      </h3>
+
+      <span class="text-cyan-400 text-sm">6 Month Internship ( Jan - Jun 2025 )</span>
+
+      <div class="mt-4 text-sm text-zinc-400 space-y-2">
+        <p>- Assisted in developing the TVRI frontend page.</p>
+        <p>- Designed ERD and class diagrams for the Balai Pialam website.</p>
+        <p>- Created UI concepts and class diagrams for the Village Service System project.</p>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+  <!-- Skills -->
+<section id="skills" class="py-16 sm:py-20 px-4 sm:px-6">
+  <div class="max-w-6xl mx-auto reveal">
+    <h2 class="text-2xl md:text-3xl font-bold mb-12 text-center">
+      Skills
+    </h2>
+
+    <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-5">
+
+      <div class="bg-zinc-900 border border-white/10 rounded-2xl p-5 text-center hover:scale-105 transition">
+        <i class="devicon-html5-plain colored text-4xl"></i>
+        <p class="mt-2 text-sm">HTML</p>
+      </div>
+
+      <div class="bg-zinc-900 border border-white/10 rounded-2xl p-5 text-center hover:scale-105 transition">
+        <i class="devicon-css3-plain colored text-4xl"></i>
+        <p class="mt-2 text-sm">CSS</p>
+      </div>
+
+      <div class="bg-zinc-900 border border-white/10 rounded-2xl p-5 text-center hover:scale-105 transition">
+        <i class="devicon-javascript-plain colored text-4xl"></i>
+        <p class="mt-2 text-sm">JavaScript</p>
+      </div>
+
+      <div class="bg-zinc-900 border border-white/10 rounded-2xl p-5 text-center hover:scale-105 transition">
+        <i class="devicon-tailwindcss-original colored text-4xl"></i>
+        <p class="mt-2 text-sm">Tailwind</p>
+      </div>
+
+      <div class="bg-zinc-900 border border-white/10 rounded-2xl p-5 text-center hover:scale-105 transition">
+        <i class="devicon-bootstrap-plain colored text-4xl"></i>
+        <p class="mt-2 text-sm">Bootstrap</p>
+      </div>
+
+      <div class="bg-zinc-900 border border-white/10 rounded-2xl p-5 text-center hover:scale-105 transition">
+        <i class="devicon-php-plain colored text-4xl"></i>
+        <p class="mt-2 text-sm">PHP</p>
+      </div>
+
+      <div class="bg-zinc-900 border border-white/10 rounded-2xl p-5 text-center hover:scale-105 transition">
+        <i class="devicon-laravel-original colored text-4xl"></i>
+        <p class="mt-2 text-sm">Laravel</p>
+      </div>
+
+      <div class="bg-zinc-900 border border-white/10 rounded-2xl p-5 text-center hover:scale-105 transition">
+        <i class="devicon-mysql-plain colored text-4xl"></i>
+        <p class="mt-2 text-sm">MySQL</p>
+      </div>
+
+      <div class="bg-zinc-900 border border-white/10 rounded-2xl p-5 text-center hover:scale-105 transition">
+        <i class="devicon-github-original text-4xl"></i>
+        <p class="mt-2 text-sm">GitHub</p>
+      </div>
+
+      <div class="bg-zinc-900 border border-white/10 rounded-2xl p-5 text-center hover:scale-105 transition">
+        <i class="devicon-figma-plain colored text-4xl"></i>
+        <p class="mt-2 text-sm">Figma</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+  <!-- Projects -->
+  <section id="projects" class="py-16 sm:py-20 px-4 sm:px-6 bg-zinc-900/40">
+    <div class="max-w-7xl mx-auto reveal">
+      <h2 class="text-2xl md:text-3xl font-bold mb-12 text-center">Projects</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 sm:gap-8">
+
+        <div class="bg-zinc-900 border border-white/10 rounded-2xl overflow-hidden hover:scale-[1.02] transition duration-300 shadow-lg">
+          <img src="img/project1.PNG" class="w-full h-40 sm:h-44 object-cover" alt="project">
+
+          <div class="p-5">
+            <h3 class="text-xl font-semibold">Point Of Sales (POS)</h3>
+            <p class="text-zinc-400 mt-2">Laravel • MySQL • Bootstrap • AdminLTE</p>
+
+            <a href="https://github.com/" target="_blank" class="inline-block mt-4 px-5 py-3 rounded-xl bg-cyan-400 text-black font-semibold hover:scale-105 transition">
+              View GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-zinc-900 border border-white/10 rounded-2xl overflow-hidden hover:scale-[1.02] transition duration-300 shadow-lg">
+          <img src="img/project2.PNG" class="w-full h-40 sm:h-44 object-cover" alt="project">
+
+          <div class="p-5">
+            <h3 class="text-xl font-semibold">Library System</h3>
+            <p class="text-zinc-400 mt-2">Laravel • PHP • MySQL • Bootstrap • AdminLTE</p>
+
+            <a href="https://github.com/" target="_blank" class="inline-block mt-5 px-5 py-3 rounded-xl bg-cyan-400 text-black font-semibold hover:scale-105 transition">
+              View GitHub
+            </a>
+          </div>
+        </div>
+
+        <div class="bg-zinc-900 border border-white/10 rounded-2xl overflow-hidden hover:scale-[1.02] transition duration-300 shadow-lg">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800" class="w-full h-40 sm:h-44 object-cover" alt="project">
+
+          <div class="p-5">
+            <h3 class="text-xl font-semibold">Portfolio Website</h3>
+            <p class="text-zinc-400 mt-2">Tailwind CSS • Responsive Design</p>
+
+            <a href="https://github.com/" target="_blank" class="inline-block mt-5 px-5 py-3 rounded-xl bg-cyan-400 text-black font-semibold hover:scale-105 transition">
+              View GitHub
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="footer" class="py-8 px-4 sm:px-6 border-t border-white/10">
+    <div class="max-w-6xl mx-auto text-center text-zinc-400">
+
+      <div class="flex justify-center gap-5 mt-5">
+        <a href="https://github.com" target="_blank" class="hover:text-cyan-400 transition">GitHub</a>
+        <a href="#" class="hover:text-cyan-400 transition">Instagram</a>
+        <a href="#" class="hover:text-cyan-400 transition">WhatsApp</a>
+      </div>
+
+      <p class="mt-6 text-sm">© 2026 Axell Developer. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    lucide.createIcons();
+
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    const mobileLinks = document.querySelectorAll('.mobile-link');
+
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    mobileLinks.forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.add('hidden');
+      });
+    });
+
+    const reveals = document.querySelectorAll('.reveal');
+
+    function revealSections() {
+      reveals.forEach(section => {
+        const windowHeight = window.innerHeight;
+        const revealTop = section.getBoundingClientRect().top;
+        const revealPoint = 100;
+
+        if (revealTop < windowHeight - revealPoint) {
+          section.classList.add('active');
+        }
+      });
+    }
+
+    window.addEventListener('scroll', revealSections);
+    revealSections();
+  </script>
+
+</body>
+</html>
